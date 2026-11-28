@@ -7,6 +7,9 @@ on:
     - cron: '17 6 * * 1'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   predictors:
     runs-on: ubuntu-latest
