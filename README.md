@@ -1,5 +1,16 @@
 # scigantic-msa
 
+<p align="center">
+    <a href="https://github.com/Scigantic/scigantic-msa/actions/workflows/ci.yml">
+        <img alt="CI" src="https://github.com/Scigantic/scigantic-msa/actions/workflows/ci.yml/badge.svg" /></a>
+    <a href="https://pypi.org/project/scigantic-msa/">
+        <img alt="PyPI" src="https://img.shields.io/pypi/v/scigantic-msa" /></a>
+    <a href="https://pypi.org/project/scigantic-msa/">
+        <img alt="PyPI - Python Version" src="https://img.shields.io/pypi/pyversions/scigantic-msa" /></a>
+    <a href="https://github.com/Scigantic/scigantic-msa/blob/main/LICENSE">
+        <img alt="License" src="https://img.shields.io/github/license/Scigantic/scigantic-msa" /></a>
+</p>
+
 Build a multiple sequence alignment (MSA) for a protein sequence, and write
 the input files for the structure predictor you are about to run:
 AlphaFold 3, Boltz, Chai-1, ColabFold, OpenFold3 or Protenix.
@@ -21,6 +32,8 @@ The open data lookup is on by default, so `run` contacts the open data
 hosts (two public S3 buckets and Hugging Face) even when the ColabFold
 server is your own. On a machine with no internet access, pass
 `--no-open` or set `SCIGANTIC_MSA_NO_REMOTE=1`.
+
+## Quickstart
 
 ```
 pip install scigantic-msa
